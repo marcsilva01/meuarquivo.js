@@ -1,0 +1,36 @@
+body {
+    background-color: rgba(158, 85, 59, 0.745);
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color: rgba(23, 21, 20, 0.745);
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 16px;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(223, 223, 229);
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: rgb(197, 197, 186);
+    color: white;
+}
+
+button:hover {
+    background-color: rgb(228, 228, 83);
+}
